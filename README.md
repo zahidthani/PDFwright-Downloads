@@ -1,14 +1,14 @@
 # PDFwright
 
-*Formerly PDF Master: same app, new name.*
+*Formerly PDF Master: same app, new name. An installed PDF Master keeps its documents list, settings, test period and license when PDFwright is installed.*
 
-A free PDF editor for Mac, Windows and Linux. No subscription, and it works offline on your computer.
+A PDF editor for your computer, paid once: no subscription, and it works offline. **Try it free for 14 days**, then keep it with a [lifetime license ($199)](https://buy.stripe.com/6oU5kFeet9FL4uRfOSb3q00).
 
 Read, edit text and images, comment, fill and sign forms, build forms, organize and combine pages, make scans searchable, password-protect, permanently redact, compress, convert and compare.
 
 ## Download
 
-**[Get the latest version](https://github.com/zahidthani/PDFwright-Downloads/releases/latest)**. You don't need a GitHub account. Scroll down to **Assets** and pick your computer (versions before 1.5.0 are named `PDF-Master-<version>-…`):
+**[Get the latest version](https://github.com/zahidthani/PDFwright-Downloads/releases/latest)**. You don't need a GitHub account. Scroll down to **Assets** and pick your computer:
 
 | Your computer | File |
 |---|---|
@@ -18,9 +18,16 @@ Read, edit text and images, comment, fill and sign forms, build forms, organize 
 | Windows, no installer needed | `PDFwright-<version>-win-x64-portable.zip` |
 | Linux (x64) | `PDFwright-<version>-linux-x86_64.AppImage` |
 
-## A 14-day test version
+## Try it, then keep it
 
-The versions on this page are **test builds**. Each one works for 14 days from the first time you open it on a computer, and shows how many days are left. After that it shows a thank-you message instead of opening documents. Your files are never changed, locked or deleted, and you can keep opening them in any other PDF app.
+Every download is the full app for **14 days** from the first time you open it on a computer; it shows how many days
+are left. A **[lifetime license ($199)](https://buy.stripe.com/6oU5kFeet9FL4uRfOSb3q00)** keeps it: a license key for up to 3 of your own computers, every
+future version, and direct support from inside the app. Enter the key on the trial notice or in Help › License….
+
+Without a key, after 14 days the app shows a message instead of opening documents. Your files are never changed,
+locked or deleted, and you can keep opening them in any other PDF app.
+
+1.5.0 is for Mac only for now; Windows and Linux follow (use 1.4.3 from the [list of releases](https://github.com/zahidthani/PDFwright-Downloads/releases) until then).
 
 ## The first time you open it
 
@@ -35,12 +42,14 @@ Only download PDFwright from this page. To check that a download is intact, comp
 
 ## How well it has been tested
 
-This is an early test version. Before release, the real app was started automatically on Apple silicon and Intel Macs and on Windows, where it opened, edited and saved a file. Most hands-on use so far has been on one Intel Mac, so keep your own copy of important documents. Saving a redacted or sanitized document creates a new file, and your original stays as it was.
+PDFwright is a young app. Before each release, the finished app is started automatically and opens, edits and saves files, and the license and update checks are tried against the real servers. Most hands-on use so far has been on one Intel Mac, so keep your own copy of important documents. Saving a redacted or sanitized document creates a new file, and your original stays as it was.
 
 **Found a problem?** [Open an issue](https://github.com/zahidthani/PDFwright-Downloads/issues). In the app, **Help › Report a Problem…** gives you details to paste in. Please don't attach private documents.
 
 ## Licence and source code
 
 PDFwright is free software under the [GNU Affero General Public License v3](LICENSE), and it comes with no warranty. It's built on MuPDF and other open-source projects, listed in the app under **Help › Third-Party Notices…**
+
+The lifetime license sells the license key, the updates and support. Buying it does not change any right the AGPL gives you, and the source code is offered to everyone who has a copy, buyer or not.
 
 **Written offer for the source code:** for at least three years from the date you received a version, anyone who has it can get the complete corresponding source code of that version, at no charge. To ask for it, [open an issue](https://github.com/zahidthani/PDFwright-Downloads/issues) titled "Source code request" and name the version.
