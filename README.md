@@ -27,7 +27,7 @@ future version, and direct support from inside the app. Enter the key on the tri
 Without a key, after 14 days the app shows a message instead of opening documents. Your files are never changed,
 locked or deleted, and you can keep opening them in any other PDF app.
 
-Version 1.5 is for Mac only for now; Windows and Linux follow (use 1.4.3 from the [list of releases](https://github.com/zahidthani/PDFwright-Downloads/releases) until then).
+Version 1.6.3 is for Mac and Windows; Linux follows (use 1.4.3 from the [list of releases](https://github.com/zahidthani/PDFwright-Downloads/releases) until then).
 
 ## The first time you open it
 
