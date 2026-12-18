@@ -4,7 +4,7 @@
 
 A PDF editor for your computer, paid once: no subscription, and it works offline. **Try it free for 14 days**, then keep it with a [lifetime license ($199)](https://buy.stripe.com/6oU5kFeet9FL4uRfOSb3q00).
 
-Read, edit text and images, comment, fill and sign forms, build forms, organize and combine pages, make scans searchable, password-protect, permanently redact, compress, convert and compare.
+Read, edit text and images, comment, fill and sign forms, build forms, organize and combine pages, make scans searchable, password-protect, remove hidden information, compress, convert and compare.
 
 ## Download
 
@@ -27,7 +27,7 @@ future version, and direct support from inside the app. Enter the key on the tri
 Without a key, after 14 days the app shows a message instead of opening documents. Your files are never changed,
 locked or deleted, and you can keep opening them in any other PDF app.
 
-Version 1.6.4 is for Mac and Windows; Linux follows (use 1.4.3 from the [list of releases](https://github.com/zahidthani/PDFwright-Downloads/releases) until then).
+Version 1.7.1 is for Mac, Windows and Linux. Redaction is switched off in this version while we improve it: please don't use Redact in 1.6.4 or earlier for private information.
 
 ## The first time you open it
 
@@ -42,7 +42,7 @@ Only download PDFwright from this page. To check that a download is intact, comp
 
 ## How well it has been tested
 
-PDFwright is a young app. Before each release, the finished app is started automatically and opens, edits and saves files, and the license and update checks are tried against the real servers. Most hands-on use so far has been on one Intel Mac, so keep your own copy of important documents. Saving a redacted or sanitized document creates a new file, and your original stays as it was.
+PDFwright is a young app. Before each release, the finished app is started automatically and opens, edits and saves files, and the license and update checks are tried against the real servers. Most hands-on use so far has been on one Intel Mac, so keep your own copy of important documents. Saving a document after Remove Hidden Information creates a new file, and your original stays as it was.
 
 **Found a problem?** [Open an issue](https://github.com/zahidthani/PDFwright-Downloads/issues). In the app, **Help › Report a Problem…** gives you details to paste in. Please don't attach private documents.
 
