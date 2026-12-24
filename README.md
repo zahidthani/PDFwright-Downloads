@@ -27,7 +27,7 @@ future version, and direct support from inside the app. Enter the key on the tri
 Without a key, after 14 days the app shows a message instead of opening documents. Your files are never changed,
 locked or deleted, and you can keep opening them in any other PDF app.
 
-Version 1.8.1 is for Mac, Windows and Linux. Redaction is switched off in this version while we improve it: please don't use Redact in 1.6.4 or earlier for private information.
+Version 1.8.2 is for Mac, Windows and Linux. Redaction is switched off in this version while we improve it: please don't use Redact in 1.6.4 or earlier for private information.
 
 ## The first time you open it
 
